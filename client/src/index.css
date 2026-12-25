@@ -8,9 +8,9 @@
   --color-sand: #efe8dc;
   --color-beige: #d9cdb8;
   --color-oak: #a67c52;
-  --color-oak-dark: #8a6340;
+  --color-oak-dark: #86603c;
   --color-walnut: #6b4a2f;
-  --color-stone: #8a8279;
+  --color-stone: #6b645b;
   --color-charcoal: #2b2a28;
 }
 
@@ -18,13 +18,39 @@
   html {
     scroll-behavior: smooth;
   }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
   body {
     @apply bg-cream font-sans text-charcoal antialiased;
   }
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     @apply font-display;
   }
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-oak;
+  }
+  ::selection {
+    @apply bg-oak/30;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-24;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-oak-dark;
+  }
+  .skeleton {
+    @apply animate-pulse bg-sand;
   }
 }
