@@ -1,5 +1,6 @@
 We will be continuing the project from:
 
-6. Context
-        client/src/context/AuthContext.jsx
+9. Layout
+
+        client/src/components/layout/Layout.jsx
 
