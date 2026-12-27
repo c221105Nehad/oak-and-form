@@ -1,6 +1,6 @@
 We will be continuing the project from:
 
-9. Layout
+13. Pages: authentication
 
-        client/src/components/layout/Layout.jsx
+        client/src/pages/auth/Login.jsx
 
