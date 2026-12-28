@@ -1,6 +1,6 @@
 We will be continuing the project from:
 
-13. Pages: authentication
+15. Pages: content
 
-        client/src/pages/auth/Login.jsx
+        client/src/pages/NotFound.jsx
 
